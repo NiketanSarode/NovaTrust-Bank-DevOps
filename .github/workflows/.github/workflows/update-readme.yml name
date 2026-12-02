@@ -1,0 +1,43 @@
+name: Update README Screenshots
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'screenshots/**'
+      - 'generate_screenshots.py'
+      - 'README.md'
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Generate Screenshot Section
+        run: python generate_screenshots.py
+
+      - name: Commit README Changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md
+
+          if git diff --cached --quiet; then
+            echo "No README changes."
+          else
+            git commit -m "docs: update README screenshots"
+            git push
+          fi
