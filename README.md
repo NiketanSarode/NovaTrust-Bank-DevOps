@@ -403,6 +403,174 @@ containerized application and infrastructure monitoring setup.
 
 <!-- SCREENSHOTS:START -->
 
+### Dashboard
+
+<div align="center">
+
+<img src="./screenshots/dashboard.png" alt="Dashboard" width="100%"/>
+
+</div>
+
+### Database Tables
+
+<div align="center">
+
+<img src="./screenshots/database-tables.png" alt="Database Tables" width="100%"/>
+
+</div>
+
+### Docker Compose,Yml
+
+<div align="center">
+
+<img src="./screenshots/docker-compose,yml.png" alt="Docker Compose,Yml" width="100%"/>
+
+</div>
+
+### Docker Images
+
+<div align="center">
+
+<img src="./screenshots/docker-images.png" alt="Docker Images" width="100%"/>
+
+</div>
+
+### Docker Volume
+
+<div align="center">
+
+<img src="./screenshots/docker-volume.png" alt="Docker Volume" width="100%"/>
+
+</div>
+
+### Grafana Alert Rules
+
+<div align="center">
+
+<img src="./screenshots/grafana-alert-rules.png" alt="Grafana Alert Rules" width="100%"/>
+
+</div>
+
+### Grafana Alert
+
+<div align="center">
+
+<img src="./screenshots/grafana-alert.png" alt="Grafana Alert" width="100%"/>
+
+</div>
+
+### Grafana Monitoring Dashboard (2)
+
+<div align="center">
+
+<img src="./screenshots/grafana-monitoring-dashboard (2).png" alt="Grafana Monitoring Dashboard (2)" width="100%"/>
+
+</div>
+
+### Grafana Monitoring Dashboard
+
+<div align="center">
+
+<img src="./screenshots/grafana-monitoring-dashboard.png" alt="Grafana Monitoring Dashboard" width="100%"/>
+
+</div>
+
+### Jenkins Stages
+
+<div align="center">
+
+<img src="./screenshots/jenkins-stages.png" alt="Jenkins Stages" width="100%"/>
+
+</div>
+
+### Landing Page
+
+<div align="center">
+
+<img src="./screenshots/landing-page.png" alt="Landing Page" width="100%"/>
+
+</div>
+
+### Login
+
+<div align="center">
+
+<img src="./screenshots/login.png" alt="Login" width="100%"/>
+
+</div>
+
+### Node Exporter Running
+
+<div align="center">
+
+<img src="./screenshots/node-exporter-running.png" alt="Node Exporter Running" width="100%"/>
+
+</div>
+
+### Profile
+
+<div align="center">
+
+<img src="./screenshots/profile.png" alt="Profile" width="100%"/>
+
+</div>
+
+### Prometheus Connection
+
+<div align="center">
+
+<img src="./screenshots/prometheus-connection.png" alt="Prometheus Connection" width="100%"/>
+
+</div>
+
+### Prometheus Running
+
+<div align="center">
+
+<img src="./screenshots/prometheus-running.png" alt="Prometheus Running" width="100%"/>
+
+</div>
+
+### Running Containers
+
+<div align="center">
+
+<img src="./screenshots/running-containers.png" alt="Running Containers" width="100%"/>
+
+</div>
+
+### Running Ec2 Instance
+
+<div align="center">
+
+<img src="./screenshots/running-ec2-instance.png" alt="Running Ec2 Instance" width="100%"/>
+
+</div>
+
+### Security Groups
+
+<div align="center">
+
+<img src="./screenshots/security-groups.png" alt="Security Groups" width="100%"/>
+
+</div>
+
+### Transaction
+
+<div align="center">
+
+<img src="./screenshots/transaction.png" alt="Transaction" width="100%"/>
+
+</div>
+
+### Webhook
+
+<div align="center">
+
+<img src="./screenshots/webhook.png" alt="Webhook" width="100%"/>
+
+</div>
+
 <!-- SCREENSHOTS:END -->
 ---
 
